@@ -1,0 +1,22 @@
+{
+  "name": "KNUH(칠곡) 물류팀 - 진료/수술재료 관리",
+  "short_name": "KNUH 물류팀",
+  "description": "칠곡경북대학교병원 물류팀 진료재료 및 수술재료 재고관리 시스템",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#C41230",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

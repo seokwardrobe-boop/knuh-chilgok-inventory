@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Malgun Gothic', '맑은 고딕', sans-serif;
+}
+
+/* 스크롤바 스타일 */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #C41230;
+  border-radius: 3px;
+}
+
+/* 테이블 줄무늬 */
+.table-row-even {
+  background-color: #ffffff;
+}
+
+.table-row-odd {
+  background-color: #f9fafb;
+}
+
+/* 상태 뱃지 */
+.badge-shortage {
+  @apply inline-flex items-center px-2 py-1 rounded-full text-xs font-bold bg-red-500 text-white;
+}
+
+.badge-normal {
+  @apply inline-flex items-center px-2 py-1 rounded-full text-xs font-bold bg-green-500 text-white;
+}
+
+.badge-excess {
+  @apply inline-flex items-center px-2 py-1 rounded-full text-xs font-bold bg-yellow-500 text-gray-800;
+}
+
+/* 로딩 스피너 */
+.spinner {
+  @apply animate-spin rounded-full border-2 border-gray-300 border-t-red-600;
+}
